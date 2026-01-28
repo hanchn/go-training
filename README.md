@@ -10,7 +10,7 @@
 
 ## 1. Go 基础与工具链（最短上手）
 
-1. Go 安装与版本管理（gvm/asdf/官方安装）
+1. [Go 安装与版本管理（gvm/asdf/官方安装）](./docs/01/01.md)
 2. `go env / go version / go help`
 3. Go Modules：`go mod init/tidy/vendor`
 4. 常用命令：`go run/build/test/fmt/vet/doc/list`
